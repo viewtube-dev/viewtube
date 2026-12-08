@@ -1,13 +1,32 @@
 # ViewTube Sovereign System — Initial Implementation Plan
 
+**Production Date:** 2026-12-08  
+**Last Edited:** 2026-12-08  
+**Class:** PROGRAM  
 **Status:** PROPOSED / DISCOVERY-GATED IMPLEMENTATION PLAN  
-**Created:** 2026-12-08  
-**Repository:** `viewtube-dev/viewtube`  
-**Target baseline:** `fix/studio-controls-regression-recovery-2026-10-31`  
-**Planning branch:** `docs/sovereign-system-implementation-plan-2026-12-08`  
-**Purpose:** Establish one coherent, user-governed operating system for ViewTube documentation, tasks, AI agents, development coordination, communications, historical knowledge, evidence, and continuous quality.
+**Concern:** integrated sovereign documentation, task, agent, logging, indexing, communication, knowledge, evidence, and system-quality operations  
+**Owner:** ViewTube Sovereign System Program  
+**Registry ID:** DOC-PROGRAM-SOVEREIGN-SYSTEM  
+**Last Audited Main SHA:** NOT SET — this plan was reconciled against the explicitly requested target branch, not audited against main  
+**Supersedes:** docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md as the current sovereign-system execution plan; the prior resource-rebuild proposal remains a donor pending no-loss reconciliation  
+**Related Authorities:** docs/governance/DOCUMENTATION.md; docs/governance/CONVERGENCE.md; docs/governance/TASK_AUTHORITY.md; docs/governance/CONVERSATION_OS.md; docs/governance/CROWN.md; docs/governance/VERIFICATION.md; docs/architecture/PRODUCT_COMPLETION_CONSTITUTION.md; docs/architecture/PRODUCT_ARCHITECTURE.md; docs/programs/INTEGRATED_APPLICATION.md
+
+**Repository:** viewtube-dev/viewtube  
+**Target baseline:** fix/studio-controls-regression-recovery-2026-10-31 at ac3237e1cd309ffd597e091883381b530682d53c  
+**Planning branch:** docs/sovereign-system-implementation-plan-2026-12-08
 
 > This is an initial plan and requirements baseline, not evidence that the proposed systems have been implemented. Repository findings below are limited to the inspection performed on the target branch. All implementation and migration claims require repository and test evidence.
+
+## Existing-work check and convergence decision
+
+- **Capability IDs:** CAP-DOCUMENT-GOVERNANCE; CAP-VERIFICATION.
+- **Plan family:** PLAN-FAMILY-DOCS-AGENTS. Its current survivor remains docs/programs/INTEGRATED_APPLICATION.md. This document is a subordinate execution plan within that family, not a replacement for the Integrated Application Program.
+- **Relationship:** EXPANDS / CONTINUATION of existing governance and master-resource reconstruction work.
+- **Convergence action:** UPDATE / EXTEND existing authorities and plans; consolidate the prior resource-rebuild proposal into this plan after no-loss review. Do not create a second Conversation OS, Documentation Constitution, Crown, Task Index, agent orchestrator, or evidence store.
+- **Existing Work Checked:** Documentation Governance; Convergence Governance; Task Authority; Conversation OS; Crown; Verification; Work Objects; Product Completion Constitution; Product Architecture and capability registry; Integrated Application Program; docs registry and front door; Recovery.md / Recovery.yaml; plan families, capability homes, code ownership and plan merge records; Ideas Registry; Royal Exchange; existing document-system, consolidation, convergence, conversation, task, and Brain skills; Task Index / Documentation OS handoff and reconciliation review; documentation-system foundation receipt; documentation-backlog integration records; P1 canonical system integration inventory.
+- **Prior-art verdict:** substantial existing infrastructure is present and must be reused. The original Task Index HTML remains an unresolved source-recovery item on this branch. The 50 proposed capabilities are candidates for semantic reconciliation, not permission to create 50 new components or tasks.
+- **Authority boundary:** Documentation Governance owns document authority and archives; Task Authority owns canonical task identity and state; Conversation OS owns work discovery/reconciliation and handoffs; Crown owns mission coordination; Verification owns evidence/completion assessment; Product Completion and Product Architecture own product-level meaning and topology.
+- **Acceptance:** one canonical plan and authority map; no duplicate governing systems; all donor material dispositioned; Task Index source located before extension; Phase 0 produces an inspectable audit and reconciliation receipt.
 
 ## 1. Executive intent
 
@@ -476,6 +495,19 @@ The prior record explicitly says this is prototype/design evidence, not current 
 
 **No canonical Task Index mutation or permanent task ID allocation is authorized by this discovery report.**
 
+### 9.1 Verified repository baseline and existing-authority findings
+
+- Repository metadata confirms viewtube-dev/viewtube; the requested target branch was at commit ac3237e1cd309ffd597e091883381b530682d53c.
+- The recursive target-branch tree contained 4,212 paths and was not truncated.
+- Repository metadata reported main as the default branch. This planning pass did not audit main and therefore does not set a Last Audited Main SHA.
+- Existing active authorities include Documentation Governance, Convergence Governance, Task Authority, Conversation OS, Crown, Verification, Product Completion Constitution, Product Architecture, and Integrated Application Program. Reuse them; do not establish competing authorities.
+- Crown already defines KING, EMPEROR, TASK AUTHORITY, ARCHIVIST, VERIFIER, domain specialists, and CREATOR. Royal Exchange already carries missions, work orders, decisions, receipts, artifacts, handoffs, and conflicts. Extend these owners instead of building a second orchestrator or communication bus.
+- Existing skills include viewtube-document-system, viewtube-document-consolidation, viewtube-ai-system-governor, viewtube-conversation-os, viewtube-conversation-handoff, viewtube-conversation-work-reconciliation, viewtube-convergence-governance, viewtube-ideas-curator, and viewtube-task-authority.
+- The inspected target-branch tree did not surface the original Task Index HTML by an obvious task-index filename. This is not proof it is absent elsewhere. Search relevant branches, PRs, HTML prototypes, historical files, conversation-intake records, and user-supplied artifacts before deciding its canonical location.
+- The active Task Authority currently defines lifecycle IDEA → CANDIDATE → ACCEPTED → PLANNED → READY → IN_PROGRESS → VERIFYING → DONE; side/terminal states DEFERRED, REJECTED, and SUPERSEDED; and health flags BLOCKED, NEEDS_DEBUGGING, NEEDS_CLARIFICATION, AT_RISK, and STALE. Permanent VT IDs are not reused; imported historical IDs become aliases.
+- The user's richer Task Index lifecycle request must map to the existing Task Authority dimensions. Do not add BLOCKED, TESTING, REVIEW, or other labels as new lifecycle states without an approved Task Authority change. Separate intake stage, lifecycle, health flags, verification state, and disposition.
+- The initial docs/MASTER folder proposal is provisional. The repository already has a substantial docs/ architecture and canonical authorities. Do not create a parallel docs/MASTER tree or move existing authorities unless Phase 0 proves that is necessary.
+
 ## 10. Authority and status vocabulary
 
 Use existing canonical status vocabularies where available. The proposed distinctions below must be mapped to existing contracts rather than introduced as a conflicting second vocabulary.
@@ -539,3 +571,57 @@ The initial system is not operational until evidence demonstrates that:
 7. Submit the plan and any proposed governance changes for review; do not merge or deploy without the applicable approval.
 
 **Current execution state:** Planning document only. No application code, Task Index, agent runtime, logging runtime, external integration, or deployment has been implemented by this plan commit.
+
+
+## Appendix A — Confirmed user decision register (1–47)
+
+| # | Confirmed requirement |
+|---|---|
+| 1 | GitHub is sovereign; external systems cannot silently overwrite canonical records. |
+| 2 | One master entry point and centralized, navigable supporting resources, placed according to existing repository architecture. |
+| 3 | Supervised autonomous AI development partners; capability does not imply permission. |
+| 4 | Comprehensive activity logging includes failures, experiments, abandoned attempts, blockers, and verified outcomes; secrets are excluded. |
+| 5 | Historical conversation intelligence recovers decisions, requirements, ideas, unfinished work, and context without treating discussion as implementation proof. |
+| 6 | Unified hierarchical task system across ViewTube, integrated with the existing Task Index HTML and system. |
+| 7 | Audit existing task identity/history first; preserve IDs and relationships and do not invent a competing scheme. |
+| 8 | Hybrid assignment: agents discover/propose/claim work; coordination handles priorities, dependencies, conflicts, and consequential assignments. |
+| 9 | Hybrid communication: central hub plus task-linked discussions, agent messages, decisions, and handoffs. |
+| 10 | Intelligent notification routing and escalation by relevance, role, ownership, dependency, priority, and interest. |
+| 11 | Hybrid performance measurement; activity supports accountability, verified outcomes and quality are primary. |
+| 12 | Integrated documents, interactive HTML, structured records, and automation. |
+| 13 | Master scope includes docs, tasks, plans, decisions, instructions, logs, handoffs, governance, skills, communications, integrations, QA, and coordination. |
+| 14 | Harvest, reconcile, merge, optimize, restructure, and align donor systems; quarantine/remove only after verified no-loss migration. Prefer extensive consolidated documents. |
+| 15 | Explicit authority hierarchy with conflicts surfaced. |
+| 16 | Proactive gap, risk, opportunity, contradiction, and stale-document discovery within authorization boundaries. |
+| 17 | Specialized agents work in coordinated teams with shared context. |
+| 18 | Comprehensive specialties across development, research, documentation, architecture, testing, security, integrations, design, project management, Brain, analytics, data quality, deployment, business, launch, and QA. |
+| 19 | Curated, searchable, versioned skills library with discovery and evaluation. |
+| 20 | Preserve failures, diagnose root causes, create corrective tasks/tests, and prevent recurrence. |
+| 21 | Evidence-based completion: code, tests, CI, runtime, screenshots where useful, PRs, deployments, and independent review as appropriate. |
+| 22 | Dynamic priorities balance user direction, beta, dependencies, severity, strategy, blockers, resources, and deadlines. |
+| 23 | Continuous health monitoring and authorized improvement with versioning and rollback. |
+| 24 | GitHub Markdown is authoritative; HTML interfaces provide operational views and controls. |
+| 25 | Markdown plus suitable structured data; one canonical writer per record. |
+| 26 | Controlled GitHub synchronization, validation, conflict handling, audit, and approvals. |
+| 27 | Superhuman Docs, Convo-Station, and external tools only when demonstrably useful and necessary. |
+| 28 | Comprehensive Command Center for tasks, agents, activity, communication, decisions, blockers, health, integrations, and launch readiness. |
+| 29 | Searchable historical conversation intelligence with provenance and evidence classification. |
+| 30 | Unified logs with live status grid, chronological journal, session records, and links to tasks/evidence. |
+| 31 | Continuous automated and scheduled documentation/system audits. |
+| 32 | Central integration/capability registry for tools, permissions, authentication, owners, workflows, and health. |
+| 33 | Least privilege, role-based permissions, protected branches, secret redaction, approvals, and audit trails. |
+| 34 | Git history, verified backups, recovery, and rollback. |
+| 35 | GitHub-native foundation with useful interfaces integrated into existing ViewTube architecture. |
+| 36 | Command Center prioritizes active priorities, tasks, assignments, blockers, recent work, health, approvals, and next actions. |
+| 37 | Existing Task Index HTML is the foundation; preserve and extend it after locating and auditing the source. |
+| 38 | Every actionable task has proportional acceptance criteria and a definition of completion. |
+| 39 | Mandatory pre-work protocol: assignment, repo/branch, history, decisions, dependencies, baseline, inspected files, risks, and approach. |
+| 40 | Mandatory post-work protocol: changes, evidence, tests, failures, unresolved issues, docs, task state, and handoff. |
+| 41 | Agents implement/test/document authorized work independently and escalate consequential/restricted changes. |
+| 42 | Coordinated Git workflow with branch authority, isolated work branches, PRs, conflict resolution, review, CI, and controlled merges. |
+| 43 | Architecture-first reuse, no duplicate runtimes/stores/components, smallest coherent fix. |
+| 44 | Risk-based unit, integration, E2E, accessibility, security, CI, and deployment testing. |
+| 45 | Separate beta and development tracks with explicit release gates and controlled promotion. |
+| 46 | Honest readiness classification; expose functional features, label appropriate experiments, disable unsafe/nonfunctional features, exclude internal/private/test-only content from public releases. |
+| 47 | User retains ultimate authority; agents distinguish suggestions, approvals, implementation facts, and unresolved questions. |
+
