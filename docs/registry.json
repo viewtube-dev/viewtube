@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "productionDate": "2026-09-26",
-  "lastEdited": "2026-10-30",
+  "lastEdited": "2026-12-08",
   "migrationState": "phase-d-brain-prompt-authority-consolidation",
   "authorityRule": "One primary authority per bounded concern. Current executable evidence verifies implementation; registry metadata determines documentation role.",
   "entries": [
@@ -1192,6 +1192,29 @@
         "docs/governance/TASK_AUTHORITY.md",
         "docs/governance/VERIFICATION.md",
         "docs/architecture/PRODUCT_ARCHITECTURE.md"
+      ]
+    },
+    {
+      "id": "DOC-PROGRAM-SOVEREIGN-SYSTEM",
+      "path": "docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md",
+      "class": "PROGRAM",
+      "status": "PROPOSED",
+      "concern": "sovereign-system-implementation",
+      "owner": "ViewTube Sovereign System",
+      "productionDate": "2026-12-08",
+      "lastEdited": "2026-12-08",
+      "supersedes": [],
+      "relatedAuthorities": [
+        "docs/governance/DOCUMENTATION.md",
+        "docs/governance/TASK_AUTHORITY.md",
+        "docs/governance/CONVERSATION_OS.md",
+        "docs/governance/CROWN.md",
+        "docs/governance/VERIFICATION.md",
+        "docs/governance/WORK_OBJECTS.md",
+        "docs/architecture/PRODUCT_COMPLETION_CONSTITUTION.md",
+        "docs/programs/INTEGRATED_APPLICATION.md",
+        "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md",
+        "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_INDEX.md"
       ]
     }
   ],
