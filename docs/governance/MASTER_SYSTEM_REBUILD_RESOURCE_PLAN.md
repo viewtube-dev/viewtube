@@ -1,6 +1,6 @@
 > **DONOR / RECONCILIATION PENDING — 2026-12-08:** The current sovereign-system execution plan is [ViewTube Sovereign System — Initial Implementation Plan](VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md). This earlier resource-rebuild proposal is retained for unique historical scope and donor recovery. Do not treat it as a second active program. Its Vault, Quick Wins, Account, and other unique material must be reconciled into the correct existing owners before this donor is archived.
 
-# ViewTube Master System Rebuild Resource Plan
+# ViewTube Master System Rebuild Resource Plan — Historical Donor
 
 **Status:** DONOR / RECONCILIATION PENDING  
 **Repository:** `viewtube-dev/viewtube`  
