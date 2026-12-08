@@ -405,6 +405,77 @@ The repository already contains relevant governance and reconstruction resources
 
 The target branch and baseline must be rechecked before implementation because branches can move. This plan does not authorize merging to protected branches or deleting donor resources.
 
+## 9A. Phase 0 discovery findings — Task Index recovery
+
+**Audit date:** 2026-12-08  
+**Status:** PARTIAL — governance and provenance inspected; original HTML donor files and uncommitted prototype not recovered.
+
+### Confirmed canonical rules
+
+The existing `docs/governance/TASK_AUTHORITY.md` is a Constitution-class authority. It states that Task Authority is the only governed interface permitted to commit canonical Task Index identity and lifecycle state. It also requires resolving the actual canonical Task Index path before mutation, treats old HTML as donor/import source and identity history, and requires historic statuses to be reconciled against current code/evidence before import.
+
+The existing Conversation & Improvement OS, Crown, Documentation Governance, Verification, Work Objects, and Product Completion Constitution already divide ownership. In particular:
+- Task Authority owns canonical task identity and lifecycle mutation.
+- Crown coordinates missions, execution, handoff, and verification; it is not a second task ledger.
+- Conversation OS and Conversation Handoffs preserve continuity and provenance; they do not mutate canonical task state automatically.
+- Documentation Governance controls canonical authorities, donor harvesting, consolidation, and Removed Archive.
+- Verification governs evidence and completion claims.
+
+Do not create competing masters, ledgers, task stores, handoff protocols, or communication registries.
+
+### Recovered donor facts from the existing handoff
+
+The existing handoff at `tasks/conversation-intake/VT-CONV-DOCS-OS-TASK-INDEX/handoff.md` identifies these two original donor filenames:
+
+- `ViewTube-Task-Index-Canonical-AI-Efficient-Debug-VT14-2026-08-28(1).html`
+- `ViewTube-Task-Index(5).html`
+
+The handoff records a prior comparison:
+- Older donor: 1,297 unique tasks.
+- Newer donor: 1,542 unique tasks.
+- Newer donor adds 245 tasks; no older task IDs were lost.
+- A small number of shared records materially changed.
+- Backend compact references were embedded in `AI_BACKEND_REFERENCE`.
+- Stable `vt-####` identity should be preserved.
+
+The handoff lists valuable donor features to preserve: stable IDs; module taxonomy; search/filter/sort; Quick Wins; statuses/debug notes; code/resource links; local backup/import/export; AI backend reference cache; provenance/debug-log concepts.
+
+These counts and comparisons are prior handoff findings, not independently re-run in this audit. The donor HTML bytes were not present in the inspected repository tree or in the enumerated HTML files in the accessible Library. Exact file recovery remains open.
+
+### Canonical path clue
+
+A repository code artifact records the historical external authority path as:
+
+`/Users/cwb/Downloads/viewtube/ViewTube-Task-Index.html`
+
+The Crown task snapshot explicitly labels it external-authority and not embedded in the runtime bundle. This path is a useful recovery clue, not proof that the file currently exists or that it is the latest version.
+
+### Prior Task Index VNext prototype — evidence classification
+
+The existing handoff and worklog describe a conversation-local Phase E prototype that was not landed in GitHub. Reported prototype results include:
+- 1,542 donor tasks imported;
+- 35 module shards and 228 aliases;
+- approximately 230 backend task references;
+- imported tasks marked reconciliation-required;
+- focused core/storage tests reported green;
+- read-only Task Index control room rendered;
+- mobile horizontal overflow reportedly fixed;
+- mutations reportedly touched only the affected shard plus manifest/ledgers.
+
+The prior record explicitly says this is prototype/design evidence, not current repository implementation. The old local branch reference `task-index-vnext-phase-e-2026-09-27` was not found in the first 500 branches inspected. No prototype source, test output, screenshot, or commit was recovered in this pass. Rebuild and revalidate from donor files and the current target baseline; do not assume those results still hold.
+
+### Required recovery sequence
+
+1. Recover the exact original HTML donor files from the user's authorized local workspace, prior conversation attachment, backup, or other verified source.
+2. Compare both donors byte-for-byte and semantically; verify the 1,297/1,542 task counts, 245 additions, stable IDs, aliases, changed records, and embedded backend reference.
+3. Recover the Phase E prototype source and tests if available; otherwise reconstruct only from the documented design and clearly label reconstruction.
+4. Reconcile donor IDs and historic statuses against current Task Authority, code, current branches, PRs, and evidence.
+5. Rebuild the structured ledger, writer, and read-only generated UI under Task Authority's existing contracts.
+6. Run import, identity-preservation, duplicate/supersession, mutation, history, evidence-gating, backup/restore, and responsive UI tests.
+7. Only after independent verification should the new ledger become canonical and the old HTML be retained as a preserved donor/archive source.
+
+**No canonical Task Index mutation or permanent task ID allocation is authorized by this discovery report.**
+
 ## 10. Authority and status vocabulary
 
 Use existing canonical status vocabularies where available. The proposed distinctions below must be mapped to existing contracts rather than introduced as a conflicting second vocabulary.
