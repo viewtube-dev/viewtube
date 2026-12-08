@@ -90,7 +90,7 @@ These are discovery tasks, not assumptions.
 
 ## Sovereign System coordination — 2026-12-08
 
-The Sovereign System Implementation Plan is a subordinate execution plan coordinated with the existing Integrated Application Program. It does not create a second Conversation OS, Crown, Task Index, documentation constitution, or evidence store.
+docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md is the canonical subordinate execution plan coordinated with the existing Integrated Application Program. It does not create a second Conversation OS, Crown, Task Index, documentation constitution, or evidence store.
 
 - Documentation Governance governs canonical documents, registry, consolidation, and archive.
 - Conversation OS governs discovery, prior-art reconciliation, proactive improvement, and handoffs.
