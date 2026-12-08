@@ -1196,7 +1196,8 @@ recent_work_log:
     action: "Consolidated confirmed user decisions and the initial 50-idea / 10-system architecture into the existing master resource plan; updated navigation, registry, plan-family relationship, and recovery records."
     source: "Current ChatGPT planning conversation and GitHub inspection of the requested target branch."
     artifacts:
-      - "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md"
+      - "docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md"
+      - "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md" # retained donor
       - "docs/Index.md"
       - "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_INDEX.md"
       - "docs/governance/MASTER_SYSTEM_REBUILD_DEPENDENCY_MAP.md"
