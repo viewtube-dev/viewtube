@@ -16,7 +16,8 @@
 
 - `docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md` — initial integrated plan for the Sovereign System; discovery-gated and not an implementation claim.
 
-- `docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md`
+- `docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md` — canonical sovereign system plan.
+- `docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md` — prior donor proposal; retain pending no-loss reconciliation.
 - `docs/governance/MASTER_SYSTEM_REBUILD_DEPENDENCY_MAP.md`
 
 ## Required supporting artifacts
