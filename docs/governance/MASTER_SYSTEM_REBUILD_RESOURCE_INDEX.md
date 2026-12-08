@@ -6,8 +6,8 @@
 
 | System | Canonical resource | Status | Notes |
 |---|---|---|---|
-| Conversation OS | `docs/governance/CONVERSATION_OS.md` or existing canonical equivalent | TO RECONCILE | Do not create a competing OS |
-| Documentation Governance | existing canonical governance resource under `docs/governance/` | TO RECONCILE | Consolidate overlaps |
+| Conversation OS | `docs/governance/CONVERSATION_OS.md` | ACTIVE | Reuse the existing authority; no competing OS |
+| Documentation Governance | `docs/governance/DOCUMENTATION.md` | ACTIVE | Reuse the existing constitution and no-loss archive rules |
 | Vault / Asset Workbench | `docs/vault/VAULT_ASSET_WORKBENCH_MASTER.md` | PLANNED | Create only if no equivalent exists |
 | Quick Wins 100 | existing tracker/plan or `docs/governance/QUICK_WINS_100_MASTER.md` | PLANNED | Recover before recreating |
 | Account System | `docs/account/VIEWTUBE_ACCOUNT_SYSTEM_MASTER.md` | PLANNED | Lane 2 architecture work |
