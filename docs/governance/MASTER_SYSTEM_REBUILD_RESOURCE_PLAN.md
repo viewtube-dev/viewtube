@@ -38,6 +38,21 @@ The user's preferred architecture is a small number of extensive, well-organized
 
 No broad migration, destructive cleanup, new runtime, or replacement interface is authorized merely by this plan.
 
+## 2.1 Existing-work check and convergence decision
+
+**Capability IDs:** CAP-DOCUMENT-GOVERNANCE; CAP-VERIFICATION.  
+**Plan family:** PLAN-FAMILY-DOCS-AGENTS. Its current survivor remains docs/programs/INTEGRATED_APPLICATION.md. This resource plan is a subordinate execution plan and reference for the sovereign documentation/agent-operations work; it does not replace the Integrated Application Program.  
+**Relationship:** EXPANDS / CONTINUATION of existing governance and master-resource reconstruction work.  
+**Convergence action:** UPDATE / EXTEND the existing master resource plan and its indexes; do not create a second Conversation OS, Documentation Constitution, Crown, Task Index, agent orchestrator, or evidence store.
+
+**Existing work checked in the initial pass:** Documentation Governance; Task Authority; Conversation OS; Crown; Verification; Work Objects; Product Completion Constitution; Product Architecture and capability registry; Integrated Application Program; docs registry and front door; Recovery.md / Recovery.yaml; plan families, capability homes, code ownership and plan merge records; Ideas Registry; Royal Exchange; existing document-system, consolidation, convergence, conversation, task, and Brain skills; Task Index / Documentation OS handoff and reconciliation review; documentation-system foundation receipt; documentation-backlog integration records; P1 canonical system integration inventory.
+
+**Prior-art verdict:** substantial existing infrastructure is present and must be reused. The original Task Index HTML remains an unresolved source-recovery item on this branch. The proposed 50 capabilities are candidates for semantic reconciliation, not permission to create 50 new components or tasks.
+
+**Authority boundary:** this plan coordinates the phased program. Documentation Governance owns document authority and archives; Task Authority owns canonical task identity and state; Conversation OS owns work discovery/reconciliation and handoffs; Crown owns mission coordination; Verification owns evidence/completion assessment; Product Completion and Product Architecture own product-level meaning and topology.
+
+**Acceptance criteria for this plan:** the ten workstreams and 50 ideas are mapped to existing capability/plan-family owners; every proposed migration has a source and disposition; the original Task Index is located and audited before extension; no duplicate authority or data store is created; Phase 0 produces an inspectable audit and reconciliation receipt.
+
 ## 3. Governing principles and proposed Sovereign System Constitution
 
 ### 3.1 Existing constitutions are the current law
