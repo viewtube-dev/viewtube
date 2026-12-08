@@ -575,6 +575,90 @@ This is consistent with the existing handoff's explicit status: Task Index VNext
 - Write the Task Index VNext implementation specification and schema proposal against the confirmed Task Authority contract.
 - Obtain approval before canonical writer/storage changes or destructive donor migration.
 
+## 9C. Task Index VNext — implementation contract to carry forward
+
+**Status:** PROPOSED DESIGN BASELINE — subject to donor recovery, schema review and Task Authority approval.
+
+### Product and storage shape
+
+- One logical Task Index, not separate ledgers per subsystem.
+- Repo-native structured records are canonical; the interface is a generated/read-only projection for browsing and a governed command path for mutations.
+- Preserve the legacy HTML as an import donor and identity/provenance source. Do not continue treating a local browser database as the system of record.
+- Storage layout (manifest, sharded records, append-only history, alias index, evidence references) is a candidate architecture, not yet frozen. The prior prototype's 35 module shards and 228 aliases are unverified historical design evidence.
+- Keep the storage format reviewable in Git diffs and amenable to deterministic validation, small scoped writes, backups and restore.
+- No new independent database or server runtime unless a demonstrated scale/security requirement cannot be met by repo-native structured storage.
+
+### Canonical task record
+
+Every canonical task record should support the Task Authority contract:
+
+- identity: permanent `VT-####` ID, title, type, aliases;
+- classification: domains, capabilities, Master Tool, impacted domains;
+- lifecycle: canonical lifecycle state, independent health flags, priority, Quick Win tag;
+- ownership: one primary owner and optional contributors/reviewer;
+- planning: parent/child, dependencies, blockers, relationships, next action;
+- acceptance: observable acceptance criteria and required verification profile;
+- maturity: architecture, backend, frontend, integration, tests, runtime, responsive, documentation, release axes;
+- evidence: typed references, provenance, assessment (PROVEN/SUPPORTED/CLAIMED/UNKNOWN/CONTRADICTED), timestamps;
+- history: append-only mutation events, source mission/work order/conversation/PR and actor;
+- migration: donor ID, source file/version/hash, import batch, reconciliation status.
+
+Do not collapse lifecycle, health, priority, maturity, or evidence into one status or completion percentage.
+
+### Governed write path
+
+1. A human/agent submits a task candidate, mutation proposal or evidence receipt.
+2. Task Authority validates identity, current state, duplicate/supersession relationships, owner, transition, acceptance, evidence and escalation rules.
+3. A deterministic writer applies the accepted mutation and appends history atomically.
+4. Generated indexes, dashboards, Crown views and agent context are read-only projections of canonical records.
+5. A failed validation changes nothing and returns a structured reason.
+6. Destructive merge, supersession, deletion, ownership conflict or consequential acceptance escalates to the Creator/authorized reviewer.
+
+No agent, generated UI, Crown report, conversation, PR or CI workflow writes canonical state through a parallel path.
+
+### Migration and identity rules
+
+- Preserve every verified legacy `vt-####` identity; never reuse an ID.
+- Imported IDs outside the canonical namespace become aliases, not replacement IDs.
+- Preserve donor task content, embedded backend references, links, debug notes, status history and module taxonomy where useful.
+- Import legacy status only as a historical claim; every task starts reconciliation-required until checked against current code, tests, PRs, runtime and current authorities.
+- Detect duplicate IDs, near-duplicate tasks, changed shared records, missing references, orphan tasks and alias collisions before import.
+- Every source row receives source-file/version/hash and import-batch provenance.
+- Reject or quarantine malformed rows; do not silently drop them.
+- Support deterministic re-import, idempotency, backup, restore and export before any canonical cutover.
+- Retain source HTML and a machine-readable import receipt in the Removed Archive/donor area after parity is proven.
+
+### Required verification before canonical cutover
+
+- Schema validation and registry/manifest consistency.
+- Stable identity and alias preservation across import/export/re-import.
+- Exact donor count and delta reconciliation against the recovered source bytes.
+- No-loss field/link/embedded-data checks.
+- Duplicate, collision, orphan, malformed-record and supersession tests.
+- Lifecycle transition and evidence-gating tests.
+- Append-only history and atomic writer failure/recovery tests.
+- Concurrency/conflict behavior and idempotent retries.
+- Backup/restore and export parity.
+- Generated UI search/filter/sort, module navigation, Quick Wins and task detail behavior.
+- Desktop, tablet, mobile portrait/landscape and narrow overflow visual/interaction checks.
+- Crown read-only integration and agent read-only query integration.
+- Independent Verifier receipt; no DONE or production cutover based solely on a successful build.
+
+### Phase E execution order
+
+1. Recover source HTML and prior prototype; record hashes and provenance.
+2. Reconcile current Task Authority, handoff design, existing registry and current target branch.
+3. Finalize schema, manifest, ID/alias strategy, history model and writer API.
+4. Implement deterministic importer and no-loss migration tests.
+5. Implement Task Authority writer and append-only history.
+6. Generate the read-only control room and search/filter projections.
+7. Connect Crown and agent context as read-only consumers.
+8. Validate export/backup/restore and run the complete verification matrix.
+9. Open a focused implementation PR; obtain independent verification and Creator approval for canonical cutover.
+10. Preserve donor HTML and prototype lineage; only then begin Phase F global backlog reconciliation.
+
+**Cutover is blocked** until the original donor files are recovered or explicitly declared unavailable after an agreed recovery attempt, the imported corpus is reconciled, and all required gates pass.
+
 ## 10. Authority and status vocabulary
 
 Use existing canonical status vocabularies where available. The proposed distinctions below must be mapped to existing contracts rather than introduced as a conflicting second vocabulary.
