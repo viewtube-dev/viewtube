@@ -49,7 +49,7 @@ This index tracks the rebuild program. It does not claim that a listed resource 
 
 ## Sovereign System implementation program — 2026-12-08
 
-- **Plan:** docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md — integrated sovereign documentation, task, agent, logging, knowledge, communication, evidence, Command Center, security, and quality program.
+- **Plan:** docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md — canonical sovereign documentation, task, agent, logging, knowledge, communication, evidence, Command Center, security, and quality program.
 - **Status:** PROPOSED; foundation-first strategy confirmed; Phase 0 repository and Task Index source recovery is the next action.
 - **Authority boundary:** This plan coordinates the work. Existing Documentation Governance, Task Authority, Conversation OS, Crown, Verification, Product Completion, Product Architecture, and Integrated Application authorities remain authoritative for their bounded concerns.
 - **Task Index:** The original HTML was not located by name in the inspected target-branch tree. Recover and inspect it before changing task UI or storage.
