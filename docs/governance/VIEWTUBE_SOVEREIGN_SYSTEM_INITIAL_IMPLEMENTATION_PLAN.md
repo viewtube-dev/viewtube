@@ -508,6 +508,73 @@ The prior record explicitly says this is prototype/design evidence, not current 
 - The user's richer Task Index lifecycle request must map to the existing Task Authority dimensions. Do not add BLOCKED, TESTING, REVIEW, or other labels as new lifecycle states without an approved Task Authority change. Separate intake stage, lifecycle, health flags, verification state, and disposition.
 - The initial docs/MASTER folder proposal is provisional. The repository already has a substantial docs/ architecture and canonical authorities. Do not create a parallel docs/MASTER tree or move existing authorities unless Phase 0 proves that is necessary.
 
+## 9B. Phase 0 governance and architecture reconciliation
+
+**Audit date:** 2026-12-08  
+**Status:** PARTIAL — current authority files inspected on the working branch; registry and base-branch freshness still require final review against the target branch before merge.
+
+### Existing authorities confirmed
+
+The repository already has active, registered authorities for the core system. The Sovereign System is an integration and execution layer over these authorities, not a replacement constitution:
+
+| Existing authority | Canonical responsibility | Boundary to preserve |
+|---|---|---|
+| `docs/governance/DOCUMENTATION.md` | Document classes, registry, lineage, no-loss consolidation, Removed Archive | Does not own task lifecycle |
+| `docs/architecture/PRODUCT_COMPLETION_CONSTITUTION.md` | Product completion north star and non-negotiable product invariants | Does not maintain task/PR/agent logs |
+| `docs/programs/INTEGRATED_APPLICATION.md` | Cross-system program, dependencies, convergence and critical paths | Exact task status remains in Task Index |
+| `docs/governance/TASK_AUTHORITY.md` | Permanent task identity, lifecycle, priority, health, reconciliation and mutation | Sole canonical task mutation interface |
+| `docs/governance/CONVERSATION_OS.md` | Agent orientation, prior-art reconciliation, improvement loop and continuity | Conversations are not a truth store |
+| `docs/governance/CROWN.md` | Multi-agent mission coordination, work orders, writer scopes, handoff and verification orchestration | Not a second task ledger or product architecture |
+| `docs/governance/VERIFICATION.md` | Acceptance gates, test/runtime/visual evidence and receipts | Implementers do not self-certify DONE |
+| `docs/governance/WORK_OBJECTS.md` | Typed object vocabulary and relationship rules | Task, Mission, PR, Conversation, Receipt, Idea and Artifact remain distinct |
+
+All eight files exist on the working branch and carry explicit registry IDs. Several headers' `Last Audited Main SHA` values are older than the current integration baseline. Treat those authorities as active governing rules, but do not claim that their contents have been freshly reconciled with the current target branch until that audit is completed.
+
+### Confirmed integration model
+
+The existing authorities already describe a coherent chain:
+
+`Product Completion Constitution → Product Architecture / Capability Registry → Integrated Application Program → Task Index / Domain Authorities → Specifications`
+
+Operationally:
+
+`Conversation OS → Crown / Royal Exchange → Work Orders / execution → Verification receipts → Task Authority`
+
+The Sovereign System should provide a unified operator experience and deterministic cross-links across this chain. It must not introduce another task store, conversation store, mission coordinator, evidence store, architecture authority, or independent agent hierarchy.
+
+### Task Index implementation gap
+
+The recursive repository tree inspected at the working branch contains 4,213 entries and 275 task/work/handoff-related files. No repo-native canonical Task Index storage/writer implementation, task-index schema, or Task Index application source was found by exact path/name search. The tree contains Task Authority, its skills, work-object contracts, Crown/Conversation OS systems, task plans and intake packages—but not the missing VNext writer/ledger.
+
+This is consistent with the existing handoff's explicit status: Task Index VNext remains planned/incomplete, and the conversation-local Phase E prototype was not landed. The repository therefore has strong governance and coordination contracts but lacks the canonical repo-native task persistence/mutation layer needed to make Task Authority fully operational.
+
+### Important existing controls to reuse
+
+- Stable `VT-####` identity; imported legacy IDs become aliases.
+- Separate task lifecycle from health flags, priority, maturity axes, Quick Win tag and evidence.
+- Task != Mission != PR != Conversation != Receipt != Idea != Artifact.
+- Conversation work items are candidates; they do not mutate canonical tasks automatically.
+- Crown coordinates; Task Authority mutates; Archivist consolidates; Verifier independently verifies.
+- Task completion requires evidence appropriate to the declared gates; code written or a passing build alone is insufficient.
+- Removed Archive retains provenance; deletion requires no-loss harvest, reachability/parity checks and rollback preservation.
+
+### Consolidation decisions
+
+1. Keep the eight existing authorities as the governing sources; update them only through their owning concern and only where an actual gap is proven.
+2. Keep `INTEGRATED_APPLICATION.md` as the cross-system program. The new Sovereign plan is a subordinate implementation roadmap, not a second program authority.
+3. Keep the existing Task Index VNext handoff as recovery/provenance input. Its detailed design should be harvested into the implementation specification rather than copied into a competing document.
+4. Use Crown / Royal Exchange for assignments, work orders, coordination and receipts; do not create an additional agent message bus.
+5. Use Conversation OS and the existing handoff schema for continuity; do not create a second transcript database.
+6. Keep one canonical evidence/verification chain and derive dashboards/indexes as projections from canonical records.
+
+### Remaining Phase 0 gates
+
+- Compare the working branch's authority files, registry entries, and program relationships against the latest target branch SHA.
+- Inspect the full registry for duplicate concern ownership and status/supersession inconsistencies.
+- Recover the original HTML donor bytes and Phase E prototype if available; otherwise mark them unavailable and reconstruct from recorded requirements with explicit provenance.
+- Write the Task Index VNext implementation specification and schema proposal against the confirmed Task Authority contract.
+- Obtain approval before canonical writer/storage changes or destructive donor migration.
+
 ## 10. Authority and status vocabulary
 
 Use existing canonical status vocabularies where available. The proposed distinctions below must be mapped to existing contracts rather than introduced as a conflicting second vocabulary.
