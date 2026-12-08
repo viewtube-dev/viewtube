@@ -1,9 +1,14 @@
-# ViewTube Master System Rebuild Resource Plan
+> **DONOR / RECONCILIATION PENDING — 2026-12-08:** The current sovereign-system execution plan is [ViewTube Sovereign System — Initial Implementation Plan](VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md). This earlier resource-rebuild proposal is retained for unique historical scope and donor recovery. Do not treat it as a second active program. Its Vault, Quick Wins, Account, and other unique material must be reconciled into the correct existing owners before this donor is archived.
 
-**Status:** PROPOSED / EXECUTION PLAN  
+# ViewTube Master System Rebuild Resource Plan — Historical Donor
+
+**Status:** DONOR / RECONCILIATION PENDING  
 **Repository:** `viewtube-dev/viewtube`  
 **Base:** `main`  
-**Purpose:** Establish one controlled resource program for reconstructing and implementing the ViewTube Conversation OS, documentation governance, Vault/Asset Workbench, Quick Wins 100, and Account System without creating competing sources of truth.
+**Current survivor:** docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md
+**Purpose:** Historical resource-rebuild proposal retained as donor context; reconcile unique material into the current sovereign program and existing domain authorities before archive.
+
+**Original purpose (historical):** Establish one controlled resource program for reconstructing and implementing the ViewTube Conversation OS, documentation governance, Vault/Asset Workbench, Quick Wins 100, and Account System without creating competing sources of truth.
 
 ## 1. Operating rule
 

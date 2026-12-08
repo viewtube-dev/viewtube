@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "productionDate": "2026-09-26",
-  "lastEdited": "2026-10-30",
+  "lastEdited": "2026-12-08",
   "migrationState": "phase-d-brain-prompt-authority-consolidation",
   "authorityRule": "One primary authority per bounded concern. Current executable evidence verifies implementation; registry metadata determines documentation role.",
   "entries": [
@@ -1193,6 +1193,33 @@
         "docs/governance/VERIFICATION.md",
         "docs/architecture/PRODUCT_ARCHITECTURE.md"
       ]
+    },
+    {
+      "id": "DOC-PROGRAM-SOVEREIGN-SYSTEM",
+      "path": "docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md",
+      "class": "PROGRAM",
+      "status": "PROPOSED",
+      "concern": "sovereign-documentation-task-agent-operations",
+      "owner": "ViewTube Sovereign System Program",
+      "productionDate": "2026-12-08",
+      "lastEdited": "2026-12-08",
+      "supersedes": [
+        "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md"
+      ],
+      "relatedAuthorities": [
+        "docs/governance/DOCUMENTATION.md",
+        "docs/governance/CONVERGENCE.md",
+        "docs/governance/CONVERSATION_OS.md",
+        "docs/governance/CROWN.md",
+        "docs/governance/TASK_AUTHORITY.md",
+        "docs/governance/VERIFICATION.md",
+        "docs/architecture/PRODUCT_COMPLETION_CONSTITUTION.md",
+        "docs/architecture/PRODUCT_ARCHITECTURE.md",
+        "docs/programs/INTEGRATED_APPLICATION.md",
+        "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_INDEX.md",
+        "docs/governance/MASTER_SYSTEM_REBUILD_DEPENDENCY_MAP.md"
+      ],
+      "lastAuditedMainSha": null
     }
   ],
   "legacyGlobalSources": [
@@ -1285,6 +1312,12 @@
       "status": "HISTORICAL",
       "supersededBy": "DOC-DOMAIN-BRAIN",
       "archiveState": "PENDING"
+    },
+    {
+      "path": "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md",
+      "status": "DONOR",
+      "supersededBy": "DOC-PROGRAM-SOVEREIGN-SYSTEM",
+      "archiveState": "ACTIVE_DONOR_UNTIL_NO_LOSS_RECONCILIATION"
     }
   ]
 }
