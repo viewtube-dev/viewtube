@@ -1196,26 +1196,25 @@
     },
     {
       "id": "DOC-PROGRAM-SOVEREIGN-SYSTEM",
-      "path": "docs/governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md",
+      "path": "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md",
       "class": "PROGRAM",
       "status": "PROPOSED",
-      "concern": "sovereign-system-implementation",
-      "owner": "ViewTube Sovereign System",
+      "concern": "sovereign-documentation-task-agent-operations",
+      "owner": "ViewTube Sovereign System Program",
       "productionDate": "2026-12-08",
       "lastEdited": "2026-12-08",
       "supersedes": [],
       "relatedAuthorities": [
         "docs/governance/DOCUMENTATION.md",
-        "docs/governance/TASK_AUTHORITY.md",
         "docs/governance/CONVERSATION_OS.md",
         "docs/governance/CROWN.md",
+        "docs/governance/TASK_AUTHORITY.md",
         "docs/governance/VERIFICATION.md",
-        "docs/governance/WORK_OBJECTS.md",
         "docs/architecture/PRODUCT_COMPLETION_CONSTITUTION.md",
-        "docs/programs/INTEGRATED_APPLICATION.md",
-        "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md",
-        "docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_INDEX.md"
-      ]
+        "docs/architecture/PRODUCT_ARCHITECTURE.md",
+        "docs/programs/INTEGRATED_APPLICATION.md"
+      ],
+      "lastAuditedMainSha": null
     }
   ],
   "legacyGlobalSources": [
