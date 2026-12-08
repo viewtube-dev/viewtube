@@ -62,7 +62,7 @@ Do not create a new document for an existing subject. Update or consolidate its 
 
 ## Sovereign system program
 
-- [ViewTube Sovereign System Implementation Plan](governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md) — approved requirements baseline, existing-authority crosswalk, ten foundational systems, 50 capability proposals, Constitution principles, phased implementation, audit findings, and reference map. Current state: proposed; Phase 0 audit remains first.
+- [ViewTube Sovereign System — Initial Implementation Plan](governance/VIEWTUBE_SOVEREIGN_SYSTEM_INITIAL_IMPLEMENTATION_PLAN.md) — approved requirements baseline, existing-authority crosswalk, ten foundational systems, 50 capability proposals, Constitution principles, phased implementation, audit findings, and reference map. Current state: proposed; Phase 0 audit remains first.
 
 ## Documentation operations
 
