@@ -988,3 +988,18 @@ Every substantial conversation must actively search for bugs, code-structure pro
 - **Result:** The first slider recovery styling was superseded/refined by a follow-up that delegates fill/focus to global defaults, removes local inset-stroke and opacity rules, inherits handle radius, and uses secondary color for the active two-tone bar. Existing token ownership was retained.
 - **Verification:** GitHub reports all four PRs merged. The three Vercel statuses on each slider PR failed with the account build-rate-limit response. No local test, typecheck, production build, browser/computed-style check or Render deployment is claimed.
 - **Next action:** Run focused Studio tests and relevant build/source-governance gates, inspect rendered slider styling on desktop/mobile, then continue the still-open primitive-library visual checks and full paginated PR reconciliation.
+
+## REC-20261208-chatgpt-001 — Sovereign System implementation plan and repository baseline
+
+- **Timestamp:** 2026-12-08 16:01 EST
+- **Agent / conversation:** GPT-6 / ChatGPT ViewTube Sovereign System planning
+- **Round:** 1 — initial durable capture; Round 2 repository-wide reconciliation remains open
+- **Category:** GOVERNANCE / SOVEREIGN SYSTEM / DOCUMENTATION PLAN
+- **Action:** Consolidated the user's confirmed requirements and decisions into the existing master resource-rebuild plan after inspecting the requested repository branch and existing governance authorities.
+- **Source:** Current planning conversation, user-confirmed Decisions 1–47, and GitHub repository inspection.
+- **Status:** IMPLEMENTED ON DOCUMENTATION BRANCH; PR review and merge not yet completed. The operating system itself is PROPOSED / NOT IMPLEMENTED.
+- **Artifacts:** docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md; docs/Index.md; docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_INDEX.md; docs/governance/MASTER_SYSTEM_REBUILD_DEPENDENCY_MAP.md; docs/registry.json; governance/convergence/plan-families.json; Recovery.md; Recovery.yaml.
+- **External identifiers:** Repository viewtube-dev/viewtube; base branch fix/studio-controls-regression-recovery-2026-10-31; base SHA ac3237e1cd309ffd597e091883381b530682d53c; work branch docs/sovereign-system-implementation-plan-2026-12-08.
+- **Result:** Preserved the existing Documentation Governance, Task Authority, Conversation OS, Crown, Verification, Product Completion, Product Architecture, Integrated Application, Recovery, convergence, ideas, and skill systems as the current authorities. Recorded the 47 confirmed user decisions, 10 foundational systems, 50 proposed capabilities, Constitution principles, phased implementation, repository references, and Phase 0 work. The original Task Index HTML was not located by name in the inspected target-branch tree; recovery is an explicit Phase 0 blocker.
+- **Verification:** Repository metadata and target branch were fetched; the target branch tree contained 4,212 paths and was not truncated; relevant governance files, skills, registries, and Task Index handoff/review records were inspected. Registry and plan-family JSON are validated before write. No application tests, build, browser checks, or runtime verification were run because this change is documentation-only.
+- **Next action:** Open and review the documentation PR, then execute Phase 0: locate the original Task Index HTML and associated data across relevant branches, PRs, history, and supplied artifacts; complete the donor/authority inventory and reconciliation matrix.
