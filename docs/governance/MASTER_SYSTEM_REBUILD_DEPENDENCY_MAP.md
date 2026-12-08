@@ -86,3 +86,18 @@ Brain context should consume canonical contracts for:
 - Which recovered artifacts are historical versus current?
 
 These are discovery tasks, not assumptions.
+
+
+## Sovereign System coordination — 2026-12-08
+
+The Sovereign System Implementation Plan is a subordinate execution plan coordinated with the existing Integrated Application Program. It does not create a second Conversation OS, Crown, Task Index, documentation constitution, or evidence store.
+
+- Documentation Governance governs canonical documents, registry, consolidation, and archive.
+- Conversation OS governs discovery, prior-art reconciliation, proactive improvement, and handoffs.
+- Crown coordinates missions, work orders, specialists, and verification routing.
+- Task Authority governs task identity, lifecycle, mutation, and evidence-gated completion.
+- Verification governs proof and completion claims.
+- Product Completion and Product Architecture govern product intent and topology.
+- The Sovereign System plan coordinates the phased integration of these owners and their operational interfaces.
+
+**First dependency:** Phase 0 must locate and inspect the original Task Index HTML and data before any Task Index implementation or migration.
