@@ -403,7 +403,7 @@ The repository already contains relevant governance and reconstruction resources
 | `docs/governance/WORK_OBJECTS.md` | Work-object relationships | Reuse existing work-object model |
 | `docs/architecture/PRODUCT_COMPLETION_CONSTITUTION.md` | Product completion governance | Align with this system Constitution |
 | `docs/programs/INTEGRATED_APPLICATION.md` | Existing integrated application program | Check for overlapping program scope |
-| `docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md` | Broader system rebuild orchestration plan | Cross-reference; avoid duplicate scope |
+| `docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md` | Prior resource-rebuild donor plan | Preserve unique Vault / Quick Wins / Account material and reconcile into current owners; not an active competing plan |
 | `docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_INDEX.md` | Master resource navigation | Update to include this plan |
 | `docs/registry.json` | Documentation registry | Register this plan with correct authority/status |
 | `governance/convergence/plan-families.json` | Plan-family convergence registry | Reconcile docs/agent/task governance family |
