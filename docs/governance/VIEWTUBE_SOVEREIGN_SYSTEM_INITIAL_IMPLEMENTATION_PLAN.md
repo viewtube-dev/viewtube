@@ -1,0 +1,470 @@
+# ViewTube Sovereign System — Initial Implementation Plan
+
+**Status:** PROPOSED / DISCOVERY-GATED IMPLEMENTATION PLAN  
+**Created:** 2026-12-08  
+**Repository:** `viewtube-dev/viewtube`  
+**Target baseline:** `fix/studio-controls-regression-recovery-2026-10-31`  
+**Planning branch:** `docs/sovereign-system-implementation-plan-2026-12-08`  
+**Purpose:** Establish one coherent, user-governed operating system for ViewTube documentation, tasks, AI agents, development coordination, communications, historical knowledge, evidence, and continuous quality.
+
+> This is an initial plan and requirements baseline, not evidence that the proposed systems have been implemented. Repository findings below are limited to the inspection performed on the target branch. All implementation and migration claims require repository and test evidence.
+
+## 1. Executive intent
+
+Build one integrated ViewTube Sovereign System that keeps the product's purpose and strategic priorities in focus; aligns developers and agents around a shared, organized purpose; enables effective two-way communication; eliminates redundant, conflicting, or contradictory work across code, plans, documentation, systems, and designs; and lets developers resume prior work without conflicts, overlap, repeated steps, blind spots, or regressions.
+
+The system is not intended to become a collection of 50 independent tools or documents. The 50 proposed capabilities are grouped into ten foundational systems, governed by one Constitution, sharing common identifiers, data contracts, authority rules, evidence, and interfaces.
+
+**Primary operating principle:** SEARCH → VERIFY → REUSE → UPDATE → EXTEND → COMBINE → CONSOLIDATE → MERGE → ADAPT → CREATE. Create a new authority or subsystem only after proving that an existing canonical resource cannot reasonably be extended.
+
+## 2. Governing requirements and confirmed decisions
+
+The following requirements were confirmed by the user during the planning interview. They are the planning baseline and must not be silently weakened by implementation convenience.
+
+### 2.1 Sovereignty, authority, and autonomy
+
+1. GitHub is the sovereign source of truth for canonical documentation, task records, decisions, policies, architecture, logs, and implementation evidence.
+2. The user retains ultimate authority over ViewTube direction and consequential decisions.
+3. Agents operate as supervised autonomous development partners: they may discover, propose, claim, plan, implement, test, document, and coordinate authorized work.
+4. Capability does not imply permission. Role-based least privilege, protected branches, explicit approval gates, and auditable consequential actions are required.
+5. Agents must distinguish suggestions, proposed changes, approved decisions, historical statements, reported work, implemented work, and verified implementation.
+6. Historical conversations and recovery artifacts inform the system but do not prove implementation or override newer confirmed decisions.
+
+### 2.2 Documentation and knowledge
+
+1. One primary master document acts as the entry point, operating manual, and navigation authority; supporting material is centralized under `/docs/MASTER/` where appropriate, subject to repository audit and existing canonical governance.
+2. Prefer a small number of extensive, well-structured documents over unnecessary fragmentation. Merge multiple documents into one comprehensive canonical document wherever this improves clarity and maintainability.
+3. Preserve separate files only where modularity materially improves ownership, permissions, automation, machine processing, usability, or maintenance.
+4. Audit donor documentation and systems; harvest useful material; reconcile contradictions; merge, optimize, restructure, and align; verify transfer; then quarantine replaced sources. Remove only after verification and recoverability/provenance requirements are met.
+5. Establish a documented authority hierarchy: confirmed user decisions and approved governance; canonical specifications; verified implementation evidence; current supporting records; historical and superseded sources. Surface conflicts rather than silently choosing.
+6. External interfaces such as Superhuman Docs or Convo-Station are optional and must be used only when demonstrably useful and necessary. They must not become competing sources of truth.
+
+### 2.3 Tasks and coordination
+
+1. The existing Task Index HTML system is the required foundation. Inspect and preserve its useful functionality, identifiers, workflows, and data contracts; extend it rather than creating a competing task manager.
+2. Add a comprehensive lifecycle, including proposed, discovered, approved, ready, assigned, in progress, blocked, testing, review, completed, verified, rejected, cancelled, superseded, deferred, and archived. Map these to existing statuses only after inspecting current behavior.
+3. Use one unified hierarchical task system with permanent IDs, macro/micro decomposition, dependencies, priorities, ownership, acceptance criteria, evidence, and links to related records. Detailed subsystem views may exist but must resolve to the central task authority.
+4. Generate task proposals from conversations, audits, logs, failed tests, blockers, and discovered gaps, with appropriate approval and deduplication.
+5. Use specialized, coordinated agent teams, a central coordinating system, a capability registry, intelligent dispatch, and task-linked collaboration.
+
+### 2.4 Work logging, communication, and evidence
+
+1. Capture meaningful development activity, including research, attempts, failures, abandoned approaches, incomplete work, blockers, decisions, and verified outcomes.
+2. Use a pre-work baseline, activity record, post-work report, and resumable handoff.
+3. Maintain a live status grid plus a chronological journal and structured session records.
+4. Maintain a central communication hub connected to task discussions, agent messages, decisions, and handoffs.
+5. Route notifications by relevance, ownership, roles, dependencies, priority, and urgency. Escalate critical blockers, conflicts, security concerns, and approvals.
+6. Track activity for accountability, but evaluate agents primarily on verified outcomes, quality, reliability, usefulness, collaboration, and instruction adherence.
+7. Completion claims require task-appropriate evidence: code, commits, PRs, test/CI results, screenshots or runtime evidence where useful, deployment checks, and independent review for consequential work.
+
+### 2.5 Engineering, release, and continuous improvement
+
+1. Inspect current architecture and reuse canonical implementations. Avoid duplicate runtimes, stores, components, services, or parallel workflows.
+2. Prefer the smallest coherent change that resolves the underlying issue; remove obsolete overrides and contradictions rather than layering additional fixes.
+3. Use isolated branches, documented integration targets, PR review, CI, conflict resolution, and controlled merges.
+4. Maintain separate beta-release and ongoing-development tracks with explicit promotion criteria.
+5. Classify feature readiness honestly. Expose functional capabilities, appropriately label limited/experimental features, disable nonfunctional or unsafe functionality, and exclude private, developer-only, test-only, or secret-bearing material from public releases.
+6. Continuously audit documentation, tasks, integrations, security, evidence, code/documentation drift, and system health. Version changes and provide rollback/recovery.
+
+## 3. Source instruction addendum — previously omitted handwritten page
+
+The following is a faithful transcription of the additional handwritten instruction image supplied on 2026-12-08. Minor punctuation and line wrapping have been normalized; wording is retained.
+
+### The purpose of the system should always remain in focus
+
+- Align all work in agents and focus their work into an organized, uniform purpose and focus.
+- Create a place where all developers and agents can effectively communicate with all others, where all can directly add and receive information.
+- Eliminate all redundant, conflicting, or contradictory work, code, plans, systems, and designs in code, docs, and elsewhere.
+- Allow developers to work as a team and be fully informed.
+- Allow developers to resume previous work with no conflict, overlap, repeated steps, blind spots, conflicts, or bugs.
+
+### Operational interpretation
+
+These are system-wide acceptance principles, not merely communication features. Every task, agent assignment, handoff, document migration, and implementation should be checked against them. The coordinating layer must make current purpose, priorities, dependencies, ownership, prior work, and known conflicts visible before work begins.
+
+## 4. Sovereign System Constitution — initial principles
+
+The Constitution is the governing contract for all system components, agents, workflows, interfaces, and integrations. It should be finalized as a dedicated canonical document only after reconciling existing governance authorities, especially Documentation, Task Authority, Conversation OS, Crown, Verification, and Product Completion governance.
+
+1. **Purpose alignment:** Keep ViewTube's approved product purpose and current strategic priorities visible and use them to align all work.
+2. **GitHub sovereignty:** GitHub contains canonical records; external systems cannot silently overwrite them.
+3. **User authority:** The user retains ultimate authority over product direction and consequential decisions.
+4. **Supervised autonomy:** Agents may act independently only within explicit permissions and approved task boundaries.
+5. **Single authority per concern:** Every bounded concern has one canonical owner; avoid competing masters and parallel systems.
+6. **Consolidation before creation:** Search, verify, reuse, update, extend, combine, and consolidate before creating new resources.
+7. **Preserve provenance:** Keep source references, historical status, migration lineage, and decision rationale.
+8. **No false completion:** Plans, conversations, branches, commits, PRs, and reported work are not interchangeable with verified implementation.
+9. **Task traceability:** Actionable work has stable identity, ownership, status, dependencies, acceptance criteria, and evidence appropriate to risk.
+10. **Team awareness:** Developers and agents can discover relevant work, decisions, communications, blockers, and prior context.
+11. **Resumability:** A handoff must allow another authorized contributor to continue without repeating work or overlooking known risks.
+12. **Conflict prevention:** Detect duplicate assignments, overlapping changes, contradictory requirements, and stale assumptions before they cause rework.
+13. **Security and least privilege:** Protect secrets, user data, accounts, protected branches, and consequential operations.
+14. **Evidence-based quality:** Test and review work proportionately to its risk and impact.
+15. **Continuous stewardship:** Monitor system health and improve it through reviewable, authorized, reversible changes.
+
+## 5. Six-layer logical architecture
+
+These are logical layers of one integrated system, not six separate applications.
+
+| Layer | Responsibility | Core capabilities |
+|---|---|---|
+| 1. Sovereign governance | Authority and boundaries | Constitution, user decisions, policies, permissions, decision register |
+| 2. Documentation and knowledge | Canonical understanding | Master documentation, resource index, historical intelligence, skills, source provenance |
+| 3. Operational management | Coordinated work | Task Index, agent registry, dispatch, teams, communication, workflow routing |
+| 4. Activity and evidence | Accountability and continuity | Work passports, activity journal, status grid, evidence ledger, handoffs |
+| 5. Interfaces and integrations | Human and tool access | Command Center, existing Task Index HTML, search, GitHub, necessary external tools |
+| 6. Quality and evolution | System integrity | Audits, tests, security, automation, backup, recovery, optimization |
+
+Shared services should be reused across layers: identity and permission checks, stable IDs, schema validation, source references, event handling, audit history, search/indexing, and status vocabularies.
+
+## 6. Ten foundational systems and the 50 integrated capabilities
+
+The following register combines the 50 proposed ideas into ten coherent systems. The numbered capabilities are retained for traceability; they are not 50 separate implementation projects.
+
+### System 1 — Sovereign Master Documentation and Governance
+
+**Purpose:** Establish the Constitution, master manual, architecture, authority hierarchy, resource navigation, and system component registry.
+
+1. Sovereign Master Control Document.
+2. Unified System Architecture Map.
+3. Master Resource Directory.
+4. Canonical Documentation Consolidation Engine.
+5. System Component Registry.
+
+### System 2 — Documentation Consolidation and Reconciliation
+
+**Purpose:** Harvest existing sources, identify duplicates and conflicts, establish canonical survivors, and preserve migration provenance.
+
+6. Task Index Evolution System (shared ownership with System 3).
+7. Dynamic Task Generation Engine (shared ownership with System 3).
+8. Macro-to-Micro Task Decomposition (shared ownership with System 3).
+9. Task Dependency and Critical Path Engine (shared ownership with System 3).
+10. Task Recovery and Resurrection System (shared ownership with System 3).
+
+**Consolidation capabilities:** duplicate and contradiction detection; donor inventory; source authority classification; migration matrix; verified quarantine; safe retirement; cross-reference repair. The task-related numbered items above are intentionally cross-linked rather than duplicated as a second task manager.
+
+### System 3 — Unified Task Index and Project Coordination
+
+**Purpose:** Extend the existing Task Index HTML into the central task authority, supporting hierarchical work, status lifecycle, ownership, dependencies, evidence, and recovery.
+
+11. AI Agent Directory and Identity Registry (shared with System 4).
+12. Specialized Agent Departments (shared with System 4).
+13. Agent Orchestration and Dispatch Engine (shared with System 4).
+14. Agent Collaboration Workspace (shared with System 4).
+15. Agent Performance and Reliability Profiles (shared with System 4).
+
+**Task Index features:** permanent IDs; macro/micro hierarchy; filters and saved views; lifecycle states; assignment/claim/reassignment; dependency graph; acceptance criteria; linked communications; linked commits/PRs; evidence; task proposals; duplicate detection; history; recovery; strategic alignment.
+
+### System 4 — Agent Operations, Orchestration, and Teamwork
+
+**Purpose:** Organize specialized agents into coordinated teams with discoverable capabilities, bounded autonomy, transparent workload, and resumable assignments.
+
+16. Universal Development Activity Journal (shared with System 5).
+17. Live Agent and Developer Status Grid (shared with System 5).
+18. Continuous Work Passport (shared with System 5).
+19. Implementation Evidence Ledger (shared with System 5 and 7).
+20. Failed Work and Experiment Archive (shared with System 5 and 7).
+
+**Agent roles may include:** architecture, engineering, research, documentation, QA, security, integrations, product design, AI Brain, analytics, data quality, deployment, business development, beta launch, skills curation, and independent review. Roles are capabilities and responsibilities, not assumptions about any specific provider's abilities.
+
+### System 5 — Activity Journal, Logging, Evidence, and Handoffs
+
+**Purpose:** Record meaningful activity and outcomes, show current work, preserve failed attempts, and allow safe continuation.
+
+21. Central Agent Communication Hub (shared with System 6).
+22. Task-Linked Conversation Threads (shared with Systems 3 and 6).
+23. Automatic Handoff Generator.
+24. Decision and Instruction Registry (shared with System 1).
+25. Intelligent Notification and Escalation Router (shared with System 6).
+
+**Work session record:** date/time; AI app/provider/model when available; account identity only when appropriate and safe; conversation reference; repository/branch; task; objective; baseline; inspected resources; decisions; actions; files changed; commits/PRs; tests; failures; evidence; unresolved items; next actions. Never log secrets, credentials, tokens, or unnecessary personal data.
+
+### System 6 — Historical Conversation Intelligence and Communication
+
+**Purpose:** Make accessible prior discussions and current communications discoverable, contextual, and linked to authoritative work records.
+
+26. Historical Conversation Intelligence Engine.
+27. Cross-Reference and Relationship Graph.
+28. Duplicate and Contradiction Detector (shared with System 2).
+29. Legacy System Harvesting and Migration (shared with System 2).
+30. Historical Recovery and Continuity Engine.
+
+**Communication features:** central hub; task-linked threads; agent-to-agent requests; announcements; decision capture; acknowledgement and resolution state; relevance-based routing; searchable history; handoffs. Historical discussion is classified separately from approved decisions and verified implementation.
+
+### System 7 — Implementation Evidence and Verification
+
+**Purpose:** Tie requirements and completion claims to inspectable evidence and risk-appropriate verification.
+
+31. Master Skills and Capabilities Library (shared with System 8).
+32. Skills Discovery and Evaluation Engine (shared with System 8).
+33. Standardized Workflow Template Library (shared with System 8).
+34. Self-Improving Agent Instruction System (shared with Systems 8 and 10).
+35. Context Assembly and Retrieval Engine (shared with System 8).
+
+**Evidence capabilities:** requirement-to-test mapping; code and file references; commit/PR linkage; CI and build evidence; runtime/deployment checks; UI screenshots where relevant; independent review for consequential work; failed test retention; evidence freshness and provenance.
+
+### System 8 — Context, Skills, and Workflow Intelligence
+
+**Purpose:** Give each agent the minimum sufficient, current context and approved workflows for its task.
+
+36. Sovereign Command Center Dashboard (shared with System 9).
+37. Interactive System Map and Navigation (shared with System 9).
+38. Unified Search and Discovery Interface (shared with Systems 6 and 9).
+39. Customizable Operational Views (shared with System 9).
+40. Timeline and Development History Explorer (shared with Systems 5, 6, and 9).
+
+**Context package:** task and acceptance criteria; authority and decisions; relevant canonical docs; previous sessions/handoffs; affected code and tests; dependencies; known conflicts; agent permissions; expected evidence. Retrieval must be relevance-based and respect access controls.
+
+### System 9 — Sovereign Command Center and Interfaces
+
+**Purpose:** Provide one coherent operational interface over shared services and canonical records.
+
+41. Central Integration and Tool Registry (shared with System 10).
+42. GitHub Synchronization and Reconciliation Engine (shared with System 10).
+43. Automated Documentation Maintenance (shared with System 10).
+44. Event-Driven Workflow Automation (shared with System 10).
+45. System Backup, Versioning, and Recovery Manager (shared with System 10).
+
+**Command Center views:** strategic purpose and priorities; task queue; agents and workload; live status; blockers; approvals; communication; recent activity; decisions; evidence; system health; integration status; release readiness; search and navigation. Reuse existing HTML and ViewTube interface conventions where practical.
+
+### System 10 — Quality, Security, Automation, and Continuous Evolution
+
+**Purpose:** Keep the system secure, coherent, accurate, recoverable, and aligned with ViewTube's objectives.
+
+46. Agent Permission and Approval Framework.
+47. Continuous System Health and Quality Auditor.
+48. ViewTube Strategic Alignment Engine.
+49. Beta Launch Readiness and Release Control Center.
+50. Sovereign System Evolution and Optimization Engine.
+
+**Cross-cutting controls:** least privilege; secret redaction; branch protection; audit trails; schema and link checks; stale-record detection; duplicate/conflict checks; backup verification; rollback; beta/development separation; release gates; periodic review.
+
+## 7. Initial implementation phases
+
+Implementation choice confirmed: **C — Foundation first, then integrated development.** Establish the Constitution, repository audit, architecture, and migration plan first. Then implement the Task Index and foundational services before integrating the remaining systems.
+
+### Phase 0 — Repository discovery and baseline audit
+
+- Confirm target repository, branch, and exact base commit.
+- Inventory current governance authorities, docs, Task Index HTML and data, conversation/agent systems, logs, handoffs, skills, interfaces, integrations, automation, and test coverage.
+- Search relevant branches, PRs, commits, and historical sources where permitted.
+- Identify existing canonical owners, duplicated or competing resources, dependencies, and data contracts.
+- Record what is verified, reported, proposed, unknown, blocked, or superseded.
+- Establish a no-destructive-change baseline.
+
+**Deliverables:** repository inventory; source/provenance map; canonical authority map; component and dependency map; migration/consolidation matrix; initial risk register; baseline verification report.
+
+### Phase 1 — Constitution and architecture
+
+- Reconcile existing Documentation, Task Authority, Conversation OS, Crown, Verification, Product Completion, and related governance.
+- Draft the Constitution and architecture without creating duplicate authorities.
+- Define common IDs, schemas, status lifecycle, event vocabulary, permissions, and approval gates.
+- Define beta/development boundaries and integration policy.
+- Obtain approval for consequential governance changes.
+
+**Deliverables:** approved Constitution; architecture specification; authority and ownership map; shared data-contract proposal; permission matrix.
+
+### Phase 2 — Documentation consolidation
+
+- Harvest useful content from current and historical donor documents.
+- Merge and restructure into comprehensive canonical resources.
+- Reconcile contradictions and preserve decision/source provenance.
+- Update indexes and registries.
+- Quarantine replaced material only after transfer checks; remove only after approved verification and recovery safeguards.
+
+**Deliverables:** master entry point; consolidated governance and system manuals; updated resource index and registry; migration manifest; quarantine register.
+
+### Phase 3 — Task Index foundation
+
+- Locate and inspect the actual Task Index HTML and associated data; its exact path is not yet established by the initial inventory.
+- Preserve existing behavior, identifiers, and workflows.
+- Add lifecycle states, hierarchy, dependencies, ownership, acceptance criteria, evidence links, filters, and history.
+- Connect task proposals and historical recovery with deduplication and review.
+- Test import/export, persistence, migration, accessibility, and responsive behavior as applicable.
+
+**Deliverable:** upgraded Task Index that remains the single task authority.
+
+### Phase 4 — Agent registry and orchestration
+
+- Define agent identity/capability records and role boundaries.
+- Implement discovery, proposal, claiming, dispatch, conflict detection, workload visibility, and escalation.
+- Establish pre-work checks and coordination protocol.
+- Connect assignments to tasks and communication threads.
+
+**Deliverable:** governed agent operations integrated with the Task Index.
+
+### Phase 5 — Logging, evidence, and handoffs
+
+- Implement structured work passports and chronological activity journal.
+- Build the live status grid from canonical session/activity records.
+- Link work to tasks, conversations, files, commits, PRs, tests, and evidence.
+- Preserve failed attempts and unresolved issues.
+- Generate resumable handoffs and verify continuity.
+
+**Deliverable:** activity, evidence, and handoff services with traceable records.
+
+### Phase 6 — Historical intelligence and context retrieval
+
+- Index accessible historical conversations and repository records.
+- Extract candidate tasks, ideas, decisions, instructions, and commitments.
+- Classify authority and implementation state; deduplicate before creating tasks.
+- Build contextual retrieval and cross-reference graph.
+- Respect access permissions and source limitations.
+
+**Deliverable:** searchable historical knowledge and task-aware context assembly.
+
+### Phase 7 — Command Center and interfaces
+
+- Reuse existing UI and HTML systems where possible.
+- Integrate Task Index, agent operations, activity, communication, decisions, evidence, and system health.
+- Add search, system map, timeline, and role-appropriate views.
+- Keep canonical data and operations behind shared services, not duplicated in the UI.
+
+**Deliverable:** integrated Sovereign Command Center.
+
+### Phase 8 — Synchronization and automation
+
+- Implement controlled GitHub updates and synchronization.
+- Add validation, conflict detection, audit trails, and approval gates.
+- Automate status-driven workflows, notifications, documentation checks, and handoff triggers.
+- Add external integrations only when useful and necessary.
+
+**Deliverable:** controlled automation and integration layer.
+
+### Phase 9 — Security, QA, backup, and recovery
+
+- Test permission boundaries, protected operations, secret handling, and data exposure.
+- Test schema integrity, IDs, task links, references, and migration correctness.
+- Run risk-based unit, integration, end-to-end, accessibility, and deployment checks.
+- Verify backups and restore/rollback procedures.
+- Conduct independent review of consequential changes.
+
+**Deliverable:** evidence-backed QA, security, and recovery report.
+
+### Phase 10 — Activation and continuous evolution
+
+- Activate approved agent workflows in controlled scope.
+- Monitor outcomes, reliability, system health, documentation drift, and task quality.
+- Review strategic alignment, beta readiness, and operational effectiveness.
+- Propose improvements; implement only within authorization and record all changes.
+
+**Deliverable:** operational system with a maintenance and improvement cycle.
+
+## 8. Shared record model and minimum traceability
+
+Use existing schemas and IDs where possible. Do not introduce new identifiers until current Task Authority and work-object contracts are inspected.
+
+| Record | Minimum traceability |
+|---|---|
+| Task | Stable ID, parent, title, outcome, priority, status, owner, dependencies, acceptance criteria, evidence, source |
+| Agent | Identity, provider/model if known, role, capabilities, permissions, availability, assignment history |
+| Work session | Session ID, agent, task, timestamp, baseline, actions, changed files, tests, results, handoff |
+| Communication | Message/thread ID, participants, task/decision links, priority, acknowledgement, resolution |
+| Decision | ID, authority, exact decision, rationale, date, affected resources, supersession status |
+| Document | Canonical path, owner, authority class, status, provenance, version, related resources |
+| Evidence | Evidence ID, claim/criterion, source, method, timestamp, result, reviewer, related task |
+| Integration | Provider, purpose, capability, permission, owner, health, dependency, data boundary |
+| Handoff | Current state, completed/failed work, evidence, risks, unresolved items, next actions |
+
+Never store API keys, tokens, credentials, or other secrets in logs, task records, documentation, or agent context.
+
+## 9. Initial documentation and repository reference map
+
+The repository already contains relevant governance and reconstruction resources. These must be reconciled before adding competing authorities.
+
+### Existing repository references inspected or identified
+
+| Resource | Known purpose / relationship | Required treatment |
+|---|---|---|
+| `docs/governance/DOCUMENTATION.md` | Documentation governance authority | Reconcile; do not replace blindly |
+| `docs/governance/TASK_AUTHORITY.md` | Task authority | Primary source for task IDs, ownership, and lifecycle contracts |
+| `docs/governance/CONVERSATION_OS.md` | Conversation/execution governance | Reconcile as an existing authority |
+| `docs/governance/CROWN.md` | Multi-agent mission coordination | Reconcile with agent orchestration |
+| `docs/governance/VERIFICATION.md` | Verification/completion rules | Align evidence and quality gates |
+| `docs/governance/WORK_OBJECTS.md` | Work-object relationships | Reuse existing work-object model |
+| `docs/architecture/PRODUCT_COMPLETION_CONSTITUTION.md` | Product completion governance | Align with this system Constitution |
+| `docs/programs/INTEGRATED_APPLICATION.md` | Existing integrated application program | Check for overlapping program scope |
+| `docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_PLAN.md` | Broader system rebuild orchestration plan | Cross-reference; avoid duplicate scope |
+| `docs/governance/MASTER_SYSTEM_REBUILD_RESOURCE_INDEX.md` | Master resource navigation | Update to include this plan |
+| `docs/registry.json` | Documentation registry | Register this plan with correct authority/status |
+| `governance/convergence/plan-families.json` | Plan-family convergence registry | Reconcile docs/agent/task governance family |
+| `governance/convergence/plan-merges.json` | Plan merge/provenance records | Preserve donor lineage and merge dispositions |
+| `.claude/skills/viewtube-document-consolidation/SKILL.md` | Consolidation workflow | Reuse and align |
+| `.claude/skills/viewtube-ai-system-governor/SKILL.md` | System governance workflow | Reuse and align |
+| `.claude/skills/viewtube-conversation-os/SKILL.md` | Conversation OS workflow | Reuse and align |
+| `.claude/skills/viewtube-document-system/SKILL.md` | Document-system workflow | Reuse and align |
+
+**Repository discovery note:** The initial recursive tree search did not identify the original Task Index HTML by an obvious task-index filename. This is not proof that it is absent. Search HTML prototypes, task dashboards, assets, historical branches, and references from existing task documentation before deciding its canonical location.
+
+### Repository and branch provenance
+
+- Repository: `https://github.com/viewtube-dev/viewtube`
+- Baseline branch: `fix/studio-controls-regression-recovery-2026-10-31`
+- Baseline commit observed: `ac3237e1cd309ffd597e091883381b530682d53c`
+- Planning branch: `docs/sovereign-system-implementation-plan-2026-12-08`
+
+The target branch and baseline must be rechecked before implementation because branches can move. This plan does not authorize merging to protected branches or deleting donor resources.
+
+## 10. Authority and status vocabulary
+
+Use existing canonical status vocabularies where available. The proposed distinctions below must be mapped to existing contracts rather than introduced as a conflicting second vocabulary.
+
+**Knowledge authority:** confirmed user decision; approved policy/architecture; canonical specification; verified implementation evidence; current supporting record; historical; superseded; unresolved.
+
+**Work lifecycle:** proposed; discovered; approved; ready; assigned; in progress; blocked; testing; review; completed; verified; rejected; cancelled; deferred; superseded; archived.
+
+**Evidence/claim state:** proposed; reported; inferred; implemented; verified implementation; failed; blocked; unknown; superseded.
+
+Key distinctions:
+- audit is not implementation;
+- plan is not completion;
+- a branch is not a merge;
+- a PR is not a merge;
+- a merge is not post-merge verification;
+- a conversation is not an approved decision unless explicitly confirmed;
+- an agent report is not independent evidence.
+
+## 11. Migration and consolidation safeguards
+
+For each donor resource:
+
+1. Record exact path, type, source branch/commit, owner if known, authority class, and status.
+2. Identify unique information, rules, code, schemas, references, and dependencies.
+3. Compare against canonical survivors and other donors.
+4. Record conflicts and their resolution authority; do not silently blend incompatible rules.
+5. Merge useful content into the canonical survivor and preserve provenance.
+6. Validate links, IDs, schemas, code references, tests, and user-visible behavior affected by migration.
+7. Mark the donor as migrated, partially harvested, retained, historical, superseded, or unresolved.
+8. Quarantine only after verification; delete only with explicit authorization and recovery safeguards.
+
+No broad deletion or mass file move is part of this initial planning change.
+
+## 12. Initial acceptance criteria
+
+The initial system is not operational until evidence demonstrates that:
+
+- [ ] The Constitution and architecture have been reconciled with existing governance and approved.
+- [ ] One canonical master entry point and resource index exist without competing masters.
+- [ ] Relevant donor documents and systems are inventoried and their provenance recorded.
+- [ ] The existing Task Index HTML is located, understood, and preserved as the foundation.
+- [ ] Task lifecycle, hierarchy, ownership, dependencies, acceptance criteria, and evidence are governed by one authority.
+- [ ] Agents can discover and claim only authorized work, with conflict and dependency visibility.
+- [ ] Pre-work, activity, post-work, and handoff records support reliable resumption.
+- [ ] Communication is task-linked, searchable, and intelligently routed.
+- [ ] Historical conversations inform work without being mistaken for verified implementation.
+- [ ] The Command Center uses shared canonical data and avoids parallel stores.
+- [ ] GitHub synchronization, permissions, conflict handling, and audit history are tested.
+- [ ] Security, backup, restore, and rollback procedures are verified.
+- [ ] Ongoing quality and documentation maintenance is operational.
+
+## 13. Immediate next actions
+
+1. Recheck the planning branch and baseline commit.
+2. Inspect the full existing governance authorities and related agent skills listed above.
+3. Locate the original Task Index HTML through repo-wide content search, references, history, and relevant branches.
+4. Build the repository inventory and reconciliation matrix before creating more canonical files.
+5. Map this plan to existing task authority and create/extend the appropriate macro task only after its ID and workflow are verified.
+6. Draft the dedicated Constitution by reconciling existing constitutional authorities.
+7. Submit the plan and any proposed governance changes for review; do not merge or deploy without the applicable approval.
+
+**Current execution state:** Planning document only. No application code, Task Index, agent runtime, logging runtime, external integration, or deployment has been implemented by this plan commit.
